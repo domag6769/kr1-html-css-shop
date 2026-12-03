@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Механическая клавиатура KeyPro K85 — характеристики, цена и заказ">
+  <title>TechStore — Клавиатура KeyPro K85</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-header__logo">Tech<span>Store</span></a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a href="index.html" class="site-nav__link">Главная</a></li>
+          <li class="site-nav__item"><a href="catalog.html" class="site-nav__link">Каталог</a></li>
+          <li class="site-nav__item"><a href="product.html" class="site-nav__link site-nav__link--active">Товар дня</a></li>
+          <li class="site-nav__item"><a href="order.html" class="site-nav__link">Оформить заказ</a></li>
+          <li class="site-nav__item"><a href="contacts.html" class="site-nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <!-- Хлебные крошки -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html" class="breadcrumbs__link">Главная</a> / 
+        <a href="catalog.html" class="breadcrumbs__link">Каталог</a> / 
+        <span class="breadcrumbs__current">KeyPro K85</span>
+      </nav>
+
+      <!-- Основной блок товара -->
+      <div class="product-detail">
+        <div class="product-detail__gallery">
+          <div class="product-detail__img-stub">Фото товара: KeyPro K85 (75%)</div>
+        </div>
+        <div class="product-detail__info">
+          <span class="product-detail__tag">В наличии • Гарантия 2 года</span>
+          <h1 class="product-detail__title">Механическая клавиатура KeyPro K85</h1>
+          <p class="product-detail__price">7 490 ₽</p>
+          <p class="product-detail__desc">
+            Компактная беспроводная механическая клавиатура формата 75% с поддержкой горячей замены свитчей (Hot-Swap), многослойной шумоизоляцией и настраиваемой RGB-подсветкой. Подключается к трём устройствам одновременно.
+          </p>
+          <div class="product-detail__actions">
+            <a href="order.html" class="button">Оформить заказ</a>
+            <!-- Кнопка вызова нативного модального окна <dialog> -->
+            <button type="button" class="button button--outline" onclick="document.getElementById('quickModal').showModal()">
+              Купить в 1 клик
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Обязательная таблица характеристик (caption, thead, tbody, th, td) -->
+      <section class="section">
+        <h2 class="section__title">Технические характеристики</h2>
+        <table class="specs-table">
+          <caption>Полная спецификация модели KeyPro K85</caption>
+          <thead>
+            <tr>
+              <th>Параметр</th>
+              <th>Значение</th>
+              <th>Примечание</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Форм-фактор</td>
+              <td>75% (84 клавиши)</td>
+              <td>Компактный размер без цифрового блока</td>
+            </tr>
+            <tr>
+              <td>Тип переключателей</td>
+              <td>Механические линейные (Red)</td>
+              <td>Ресурс 50 млн нажатий, поддержка Hot-Swap</td>
+            </tr>
+            <tr>
+              <td>Подключение</td>
+              <td>2.4 ГГц / Bluetooth 5.1 / USB-C</td>
+              <td>Кабель в оплётке 1.8 м в комплекте</td>
+            </tr>
+            <tr>
+              <td>Ёмкость аккумулятора</td>
+              <td>4000 мА·ч</td>
+              <td>До 40 часов с подсветкой / до 200 часов без</td>
+            </tr>
+            <tr>
+              <td>Вес устройства</td>
+              <td>780 г</td>
+              <td>Утяжелённый корпус для устойчивости</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <!-- Обязательное модальное окно на семантическом теге <dialog> -->
+  <dialog id="quickModal" class="modal">
+    <div class="modal__box">
+      <div class="modal__header">
+        <h3 class="modal__title">Быстрый заказ: KeyPro K85</h3>
+        <button type="button" class="modal__close" onclick="document.getElementById('quickModal').close()" aria-label="Закрыть окно">✕</button>
+      </div>
+      <p class="modal__text">Оставьте ваш номер телефона — менеджер перезвонит и оформит доставку за 2 минуты.</p>
+      <form action="order.html" class="modal__form">
+        <div class="form-field">
+          <label for="quick-name" class="form-field__label">Ваше имя</label>
+          <input type="text" id="quick-name" name="quick_name" class="form-field__input" placeholder="Иван" required>
+        </div>
+        <div class="form-field">
+          <label for="quick-phone" class="form-field__label">Телефон</label>
+          <input type="tel" id="quick-phone" name="quick_phone" class="form-field__input" placeholder="+7 (999) 000-00-00" required>
+        </div>
+        <div class="modal__actions">
+          <button type="submit" class="button">Жду звонка</button>
+          <button type="button" class="button button--outline" onclick="document.getElementById('quickModal').close()">Отмена</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <a href="#top" class="scroll-top" aria-label="Наверх страницы">↑ Наверх</a>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="site-footer__brand">TechStore — магазин периферии</p>
+        <p class="site-footer__copy">Выполнил: Садовский Роман Андреевич, группа ЭФБО 11-25</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#popular">Популярное</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

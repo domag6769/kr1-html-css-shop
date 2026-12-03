@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechStore — интернет-магазин компьютерной периферии, клавиатур и игровых мышей">
+  <title>TechStore — Главная | Магазин периферии</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- Шапка сайта (единая для всех страниц) -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-header__logo">Tech<span>Store</span></a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a href="index.html" class="site-nav__link site-nav__link--active">Главная</a></li>
+          <li class="site-nav__item"><a href="catalog.html" class="site-nav__link">Каталог</a></li>
+          <li class="site-nav__item"><a href="product.html" class="site-nav__link">Товар дня</a></li>
+          <li class="site-nav__item"><a href="order.html" class="site-nav__link">Оформить заказ</a></li>
+          <li class="site-nav__item"><a href="contacts.html" class="site-nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Основной контент страницы (только один тег main!) -->
+  <main>
+    <!-- Hero-блок -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Игровая и рабочая периферия нового уровня</h1>
+          <p class="hero__text">Механические клавиатуры, ультралёгкие мыши и студийные наушники с официальной гарантией 2 года.</p>
+          <div class="hero__actions">
+            <a href="catalog.html" class="button">Перейти в каталог</a>
+            <!-- Якорная ссылка внутри страницы -->
+            <a href="#popular" class="button button--outline">Популярные товары</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок преимуществ (id="advantages" для якорной ссылки) -->
+    <section class="section" id="advantages">
+      <div class="container">
+        <h2 class="section__title">Почему выбирают TechStore</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3 class="feature-card__title">Оригинальные бренды</h3>
+            <p class="feature-card__text">Поставляем технику напрямую от производителей без подделок.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-card__title">Быстрая доставка</h3>
+            <p class="feature-card__text">Доставим заказ курьером по Москве за 1 день или в пункт выдачи по РФ.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-card__title">Гарантия и обмен</h3>
+            <p class="feature-card__text">Вернём деньги или заменим устройство в течение 14 дней без лишних вопросов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Популярные товары (id="popular" для якорной ссылки) -->
+    <section class="section section--gray" id="popular">
+      <div class="container">
+        <h2 class="section__title">Популярные товары</h2>
+        <div class="products-grid">
+          
+          <!-- Карточка 1 с бейджем "Хит" -->
+          <article class="product-card product-card--hit">
+            <span class="product-card__badge">Хит</span>
+            <div class="product-card__img-stub">Клавиатура K85</div>
+            <h3 class="product-card__title">Механическая клавиатура KeyPro K85</h3>
+            <p class="product-card__description">Компактная механика 75% на тихих линейных переключателях с RGB-подсветкой.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">7 490 ₽</span>
+              <a href="product.html" class="button button--small">Подробнее</a>
+            </div>
+          </article>
+
+          <!-- Карточка 2 с бейджем "Скидка" -->
+          <article class="product-card product-card--discount">
+            <span class="product-card__badge product-card__badge--sale">Скидка -20%</span>
+            <div class="product-card__img-stub">Мышь AirMouse X</div>
+            <h3 class="product-card__title">Беспроводная мышь AirMouse X</h3>
+            <p class="product-card__description">Вес всего 58 грамм, сенсор 26 000 DPI, работа по радиоканалу 2.4 ГГц.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">4 200 ₽</span>
+              <a href="product.html" class="button button--small">Подробнее</a>
+            </div>
+          </article>
+
+          <!-- Карточка 3 с бейджем "Новинка" -->
+          <article class="product-card">
+            <span class="product-card__badge product-card__badge--new">Новинка</span>
+            <div class="product-card__img-stub">Наушники SoundMax</div>
+            <h3 class="product-card__title">Гарнитура SoundMax Studio</h3>
+            <p class="product-card__description">Полноразмерные наушники с объёмным звуком и съёмным микрофоном.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">6 890 ₽</span>
+              <a href="product.html" class="button button--small">Подробнее</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Самостоятельная доработка: Блок частых вопросов (FAQ) на семантическом теге details -->
+    <section class="section" id="faq">
+      <div class="container">
+        <h2 class="section__title">Частые вопросы (FAQ)</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-item__question">Как оформить заказ в магазине?</summary>
+            <p class="faq-item__answer">Выберите нужный товар в каталоге, перейдите на страницу «Оформить заказ» и заполните короткую форму. Менеджер свяжется с вами в течение 15 минут.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-item__question">Можно ли протестировать клавиатуру перед покупкой?</summary>
+            <p class="faq-item__answer">Да, в нашем шоуруме в Москве представлены тестовые стенды со всеми популярными моделями клавиатур и мышей.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Фиксированная кнопка "Наверх" (требование position: fixed + самостоятельная доработка) -->
+  <a href="#top" class="scroll-top" aria-label="Наверх страницы">↑ Наверх</a>
+
+  <!-- Подвал сайта -->
+  <footer class="site-footer" id="contacts">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="site-footer__brand">TechStore — магазин периферии</p>
+        <p class="site-footer__copy">Выполнил: Садовский Роман Андреевич, группа ЭФБО 11-25</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#popular">Популярное</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
